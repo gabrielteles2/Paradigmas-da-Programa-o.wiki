@@ -1,0 +1,41 @@
+◦Descrição do conteúdo apresentado 
+
+Palestra ministrada por Anjana Vakil, professora de inglês que virou desenvolvedora de software há 6 meses e não sabia muito sobre programação funcional e nem sobre JavaScript.  
+Admite que não é especialista nos assuntos abordados, mas apresenta sua jornada de aprendizado constante – participou de um “retiro” de programação e começou a conversar com as pessoas sobre. 
+ 
+O que é programação funcional? 
+
+É um paradigma de programação, no qual seu estilo é pautado em funções e mais funções. Mais do que isso, é um estilo de código, com uma maneira de organização e escrita, com um estilo de abordagem de projetos… além de ser um mindset que você pode adotar uma maneira de encarar uma tarefa. 
+Dessa maneira, expressa todo o programa em termos de funções, recebendo uma entrada e retornando uma saída: busca garantir o mesmo resultado para as mesmas entradas, a fim de gerenciar melhor possíveis efeitos colaterais.  
+No caso, você quer que sua função não faça nada além de pegar sua entrada, usar ela e, apenas ela, para computar uma saída e retornar ela = Função Pura. 
+Exemplo: 
+Ao invés de pensar em passos de uma receita, pensamos em como podemos expressar tudo em termos de funções: pegando entradas e retornando saídas.  
+ 
+◦Quais conhecimentos/conceitos são apresentados 
+  
+Como funcionam as linguagens de programação funcional? 
+
+Resumidamente, os valores de saída são consequência dos valores de entrada, independente do cenário em questão. 
+Exemplos de Linguagens de FP:  
+Haskell 
+Elixir  
+Clojure  
+Java Script 
+ 
+Funções de Ordem Superior:  
+funções podem usar outras funções como entrada ou uma função que pode retornar uma função como sua saída - acontece muito na programação funcional  
+Evitar gambiarras 
+Evitar mutação de dados (alterar objetos em lugares) 
+ 
+◦Qual utilidade prática dos conhecimentos/conceitos apresentados pela palestrante. 
+ 
+Por qual motivo a programação funcional é em JavaScript especificamente? 
+
+JS orientado à objetos era muito confuso 
+Pode ser um pouco menos complicado de aprender e de se manter enquanto está construindo um projeto 
+já existe uma grande comunidade de desenvolvedores que usam JS de maneira funcional – garantia de várias bibliotecas e muitos especialistas 
+Na visão da palestrante, se torna mais fácil e seguro de depurar enquanto se está construindo um projeto 
+ 
+Quando utilizar as linguagens de programação funcionais? 
+
+As linguagens de programação funcionais são bem avaliadas na hora de formular códigos que são curtos, rápidos e de fácil manutenção. Para começar, é de bom tom realizar exercícios simples e depois partir para a leitura de livros sobre essas linguagens, como Clojure e/ou Elixir 
